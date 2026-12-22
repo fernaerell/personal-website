@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { type Snippet } from 'svelte';
 
-	let { title, children }: { title: string; children: Snippet } = $props();
+	let { title, children }: { title: string; children?: Snippet } = $props();
 </script>
 
 <section id="about" class="relative isolate flex flex-col overflow-hidden bg-[#08090b] text-white">
