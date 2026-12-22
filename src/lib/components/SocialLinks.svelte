@@ -3,7 +3,7 @@
 	import { SOCIALS } from '$lib/data/site';
 </script>
 
-<ul class="flex items-center gap-4 sm:gap-5 lg:gap-6">
+<ul class="flex flex-wrap items-center gap-4 sm:gap-5 lg:gap-6">
 	{#each SOCIALS as social (social.brand)}
 		<li>
 			<a

@@ -1,0 +1,122 @@
+<script lang="ts">
+	const stats = [
+		{ value: '100K+', label: 'Youtube Subscribers' }
+	] as const;
+
+	const skills = [
+		'Content Creation'
+	] as const;
+</script>
+
+<section
+	id="about"
+	class="relative isolate flex min-h-svh flex-col overflow-hidden bg-[#08090b] text-white"
+>
+	<!-- Cinematic studio lighting -->
+	<div class="pointer-events-none absolute inset-0 -z-20" aria-hidden="true">
+		<div
+			class="absolute inset-0 bg-[linear-gradient(168deg,#15171c_0%,#0b0c0f_42%,#08090b_72%,#050506_100%)]"
+		></div>
+		<div
+			class="absolute inset-0 bg-[radial-gradient(75%_60%_at_30%_26%,rgba(126,152,196,0.17)_0%,transparent_68%)]"
+		></div>
+		<div
+			class="absolute inset-0 bg-[radial-gradient(55%_50%_at_72%_82%,rgba(196,150,104,0.11)_0%,transparent_70%)]"
+		></div>
+		<div
+			class="absolute inset-x-0 bottom-0 h-[38%] bg-[radial-gradient(120%_100%_at_36%_120%,rgba(94,110,140,0.16)_0%,transparent_72%)]"
+		></div>
+	</div>
+
+	<!-- Grid hairlines -->
+	<div class="pointer-events-none absolute inset-0 -z-10 opacity-[0.55]" aria-hidden="true">
+		<div
+			class="absolute inset-0 bg-[repeating-linear-gradient(90deg,rgba(255,255,255,0.05)_0px,rgba(255,255,255,0.05)_1px,transparent_1px,transparent_8.3333%)]"
+		></div>
+	</div>
+
+	<main class="relative z-10 flex flex-1 flex-col">
+		<div class="grid grid-cols-12 px-5 pt-28 pb-20 sm:px-8 sm:pt-32 md:px-12">
+			<div class="col-span-12 md:col-span-10 md:col-start-2">
+				<div class="flex items-center gap-4">
+					<span class="h-px w-8 bg-white/25 sm:w-12"></span>
+					<p
+						class="font-sans text-[0.625rem] font-medium tracking-[0.28em] text-white/45 uppercase sm:text-[0.6875rem]"
+					>
+						01 / About Me
+					</p>
+				</div>
+
+				<h2
+					class="font-display mt-5 text-[clamp(1.75rem,4.6vw,4.5rem)] leading-[0.95] font-extrabold tracking-[-0.03em] text-white uppercase sm:mt-6"
+				>
+					grow and become
+				</h2>
+
+				<div class="mt-7 border-t border-white/10 pt-6 sm:mt-8 sm:pt-8">
+					<p
+						class="font-sans text-[0.6875rem] leading-relaxed tracking-[0.14em] text-white/35 uppercase"
+					>
+						?
+					</p>
+
+					<!-- Stats -->
+					<dl class="mt-10 grid grid-cols-2 gap-x-6 gap-y-8 sm:mt-12 sm:grid-cols-4">
+						{#each stats as stat (stat.label)}
+							<div class="border-t border-white/10 pt-4">
+								<dd
+									class="font-display text-[clamp(1.75rem,3.4vw,3rem)] leading-none font-extrabold tracking-[-0.03em] text-white"
+								>
+									{stat.value}
+								</dd>
+								<dt
+									class="mt-3 font-sans text-[0.625rem] font-medium tracking-[0.2em] text-white/40 uppercase"
+								>
+									{stat.label}
+								</dt>
+							</div>
+						{/each}
+					</dl>
+
+					<!-- Skills -->
+					<div class="mt-12 sm:mt-16">
+						<p
+							class="mb-6 font-sans text-[0.625rem] font-medium tracking-[0.28em] text-white/45 uppercase"
+						>
+							Core Competencies
+						</p>
+						<ul class="flex flex-wrap items-center gap-4 sm:gap-5 lg:gap-6">
+							{#each skills as skill (skill)}
+								<li>
+									<span
+										class="group relative inline-flex items-center rounded-full px-4 py-2 text-[0.6875rem] font-medium tracking-[0.14em] text-white/85 uppercase transition-colors duration-300 hover:text-white focus-visible:text-white focus-visible:ring-2 focus-visible:ring-white/70 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0b0d] focus-visible:outline-none"
+									>
+										<span
+											class="absolute inset-0 rounded-full bg-white/0 ring-1 ring-white/0 transition-all duration-300 group-hover:bg-white/8 group-hover:ring-white/25"
+										></span>
+										{skill}
+									</span>
+								</li>
+							{/each}
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</main>
+
+	<!-- Vignette + film grain -->
+	<div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+		<div
+			class="absolute inset-0 bg-[radial-gradient(115%_85%_at_42%_42%,transparent_38%,rgba(0,0,0,0.55)_78%,rgba(0,0,0,0.85)_100%)]"
+		></div>
+		<div class="grain absolute inset-0 opacity-[0.16] mix-blend-overlay"></div>
+	</div>
+</section>
+
+<style>
+	.grain {
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+		background-repeat: repeat;
+	}
+</style>

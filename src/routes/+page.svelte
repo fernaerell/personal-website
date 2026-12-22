@@ -1,4 +1,6 @@
 <script lang="ts">
+	import AboutSection from '$lib/components/AboutSection.svelte';
+	import PortfolioSection from '$lib/components/PortfolioSection.svelte';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import SiteHeader from '$lib/components/SiteHeader.svelte';
 	import SocialLinks from '$lib/components/SocialLinks.svelte';
@@ -6,7 +8,7 @@
 </script>
 
 <svelte:head>
-	<title>{SITE.name} — {SITE.role}</title>
+	<title>{SITE.name}</title>
 	<meta
 		name="description"
 		content="{SITE.name} is a {SITE.role} based in {SITE.location}. Selected work, writing and contact."
@@ -53,9 +55,9 @@
 
 	<main class="relative z-10 flex flex-1 flex-col">
 		<div
-			class="grid flex-1 grid-cols-12 items-start gap-y-10 px-5 pt-28 pb-10 sm:px-8 sm:pt-32 sm:pb-12 lg:items-center lg:px-12 lg:pb-0"
+			class="grid flex-1 grid-cols-12 items-start gap-y-10 px-5 pt-28 pb-10 sm:px-8 sm:pt-32 sm:pb-12 md:items-center md:px-12 md:pb-0"
 		>
-			<div class="col-span-12 lg:col-span-7 lg:col-start-6">
+			<div class="col-span-12 md:col-span-7 md:col-start-6">
 				<div class="flex items-center gap-4">
 					<span class="h-px w-8 bg-white/25 sm:w-12"></span>
 					<p
@@ -85,7 +87,7 @@
 		</div>
 
 		<footer
-			class="relative z-10 flex items-end justify-between gap-6 border-t border-white/8 px-5 py-5 sm:px-8 lg:px-12"
+			class="relative z-10 flex items-end justify-between gap-6 border-t border-white/8 px-5 py-5 sm:px-8 md:px-12"
 		>
 			<a
 				href="mailto:{SITE.email}"
@@ -110,6 +112,9 @@
 		<div class="grain absolute inset-0 opacity-[0.16] mix-blend-overlay"></div>
 	</div>
 </section>
+
+<AboutSection />
+<PortfolioSection />
 
 <style>
 	.grain {

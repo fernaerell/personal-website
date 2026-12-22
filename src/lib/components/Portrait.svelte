@@ -37,7 +37,7 @@
 		);
 	}
 
-	@media (max-width: 1023px) {
+	@media (max-width: 768px) {
 		.portrait {
 			top: auto;
 			left: 50%;
