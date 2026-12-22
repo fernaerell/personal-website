@@ -37,7 +37,7 @@
 			{title}
 		</h2>
 
-		<div class="my-7 sm:py-8">
+		<div class="my-7 sm:py-8 flex justify-center">
 			{@render children?.()}
 		</div>
 
