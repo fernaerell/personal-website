@@ -1,4 +1,5 @@
 <script lang="ts">
+	import AboutSection from '$lib/components/AboutSection.svelte';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import SiteHeader from '$lib/components/SiteHeader.svelte';
 	import SocialLinks from '$lib/components/SocialLinks.svelte';
@@ -6,7 +7,7 @@
 </script>
 
 <svelte:head>
-	<title>{SITE.name} — {SITE.role}</title>
+	<title>{SITE.name}</title>
 	<meta
 		name="description"
 		content="{SITE.name} is a {SITE.role} based in {SITE.location}. Selected work, writing and contact."
@@ -110,6 +111,8 @@
 		<div class="grain absolute inset-0 opacity-[0.16] mix-blend-overlay"></div>
 	</div>
 </section>
+
+<AboutSection />
 
 <style>
 	.grain {
