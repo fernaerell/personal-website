@@ -1,5 +1,6 @@
 <script lang="ts">
 	import AboutSection from '$lib/components/AboutSection.svelte';
+	import PortfolioSection from '$lib/components/PortfolioSection.svelte';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import SiteHeader from '$lib/components/SiteHeader.svelte';
 	import SocialLinks from '$lib/components/SocialLinks.svelte';
@@ -113,6 +114,7 @@
 </section>
 
 <AboutSection />
+<PortfolioSection />
 
 <style>
 	.grain {
